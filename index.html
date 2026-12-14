@@ -1,27 +1,26 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kuruva Sunitha | Frontend Developer</title>
-
     <link rel="stylesheet" href="style.css">
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
-          rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
-
 <body>
 
 <!-- NAVIGATION -->
-
 <header class="header">
-
     <a href="#home" class="logo">Sunitha<span>.</span></a>
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+    <label for="menu-toggle" class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
 
     <nav class="navbar">
         <a href="#home">Home</a>
@@ -32,29 +31,14 @@
     </nav>
 
     <a href="#contact" class="nav-btn">Let's Talk</a>
-
 </header>
 
-
 <!-- HOME SECTION -->
-
 <section class="home" id="home">
-
     <div class="home-content">
-
         <p class="intro">HELLO, WELCOME TO MY PORTFOLIO</p>
-
         <h1>I'm <span>Kuruva Sunitha</span></h1>
-
         <h2>I'm a <span class="typing">Frontend Developer</span></h2>
-
-<div class="hero-stats">
-  <div><b>7.9</b><span>CGPA</span></div>
-  <div><b>8+</b><span>Skills</span></div>
-  <div><b>3+</b><span>Projects</span></div>
-  <div><b>2</b><span>Internships</span></div>
-</div>
-
         <p class="description">
             I enjoy creating beautiful, responsive and
             user-friendly websites. I am passionate about
@@ -62,325 +46,154 @@
             new technologies to build meaningful digital
             experiences.
         </p>
-
         <div class="home-buttons">
-
-            <a href="#projects" class="primary-btn">
-                View My Projects ↗
-            </a>
-
-            <a href="Sunitha-Resume.pdf"
-               target="_blank"
-               class="secondary-btn">
-                View Resume
-            </a>
-
+            <a href="#projects" class="primary-btn">View My Projects ↗</a>
+            <a href="Sunitha-Resume.pdf" target="_blank" class="secondary-btn">View Resume</a>
         </div>
+        <p class="availability"> Open to Entry-Level Opportunities</p>
 
-        <p class="availability">
-            ● Open to Entry-Level Opportunities
-        </p>
-
+        <div class="hero-stats">
+            <div><b>7.9</b><span>CGPA</span></div>
+            <div><b>8+</b><span>Skills</span></div>
+            <div><b>3+</b><span>Projects</span></div>
+            <div><b>2</b><span>Internships</span></div>
+        </div>
     </div>
 
-
-    
-
-       <div class="home-image">
-    <img src="my pic.jpg" alt="Kuruva Sunitha" class="profile-photo">
-
-
+    <div class="home-image">
+        <img src="my-pic.jpg" alt="Kuruva Sunitha" class="profile-photo">
     </div>
-
 </section>
 
-
 <!-- ABOUT SECTION -->
-
 <section class="section" id="about">
-
     <div class="section-heading">
         <p>GET TO KNOW ME</p>
         <h2>About <span>Me</span></h2>
     </div>
-
     <div class="about-box">
-
         <h3>Passionate About Web Development</h3>
-
         <p>
             I am a Computer Science and Engineering graduate
             from Santhiram Engineering College.
-
             I am interested in frontend development and enjoy
             creating attractive, responsive and user-friendly
             websites.
-
             I have knowledge of HTML, CSS, JavaScript,
             Core Java and SQL. I am continuously improving
             my technical skills through practical projects
             and learning opportunities.
         </p>
-
         <div class="about-details">
             <p><b>Location:</b> Hyderabad, Telangana</p>
             <p><b>Degree:</b> B.Tech - CSE</p>
             <p><b>CGPA:</b> 7.9</p>
         </div>
-
     </div>
-
 </section>
 
-
 <!-- SKILLS SECTION -->
-
 <section class="section" id="skills">
-
     <div class="section-heading">
         <p>MY TECHNICAL EXPERTISE</p>
         <h2>My <span>Skills</span></h2>
     </div>
-
     <div class="skills-container">
-
-        <div class="skill-card">
-            <h3>HTML5</h3>
-            <p>Semantic structure and web development</p>
-        </div>
-
-        <div class="skill-card">
-            <h3>CSS3</h3>
-            <p>Styling, layouts and responsive design</p>
-        </div>
-
-        <div class="skill-card">
-            <h3>JavaScript</h3>
-            <p>Frontend programming fundamentals</p>
-        </div>
-
-        <div class="skill-card">
-            <h3>Core Java</h3>
-            <p>Object-oriented programming</p>
-        </div>
-
-        <div class="skill-card">
-            <h3>SQL & MySQL</h3>
-            <p>Database queries and management</p>
-        </div>
-
-        <div class="skill-card">
-            <h3>Python</h3>
-            <p>Basic Python programming</p>
-        </div>
-
-        <div class="skill-card">
-            <h3>VS Code</h3>
-            <p>Development environment</p>
-        </div>
-
-        <div class="skill-card">
-            <h3>Eclipse</h3>
-            <p>Java development environment</p>
-        </div>
-
+        <div class="skill-card"><h3>HTML5</h3><p>Semantic structure and web development</p></div>
+        <div class="skill-card"><h3>CSS3</h3><p>Styling, layouts and responsive design</p></div>
+        <div class="skill-card"><h3>JavaScript</h3><p>Frontend programming fundamentals</p></div>
+        <div class="skill-card"><h3>Core Java</h3><p>Object-oriented programming</p></div>
+        <div class="skill-card"><h3>SQL & MySQL</h3><p>Database queries and management</p></div>
+        <div class="skill-card"><h3>Python</h3><p>Basic Python programming</p></div>
+        <div class="skill-card"><h3>VS Code</h3><p>Development environment</p></div>
+        <div class="skill-card"><h3>Eclipse</h3><p>Java development environment</p></div>
     </div>
-
 </section>
 
-
 <!-- EXPERIENCE SECTION -->
-
 <section class="section" id="experience">
-
     <div class="section-heading">
         <p>MY PROFESSIONAL JOURNEY</p>
         <h2>Training & <span>Experience</span></h2>
     </div>
-
     <div class="experience-box">
-
         <h3>Codegnan IT Solutions</h3>
         <p>Java Full Stack Trainee</p>
-        <p>
-            Hands-on training in Core Java, Advanced Java,
-            Data Structures and Algorithms, and frontend
-            technologies.
-        </p>
-
+        <p>Hands-on training in Core Java, Advanced Java, Data Structures and Algorithms, and frontend technologies.</p>
         <h3>DRDO - Navigation</h3>
         <p>On-site Internship | May 2025 – July 2025</p>
-        <p>
-            Successfully completed a short-term internship
-            focused on Navigation.
-        </p>
-
+        <p>Successfully completed a short-term internship focused on Navigation.</p>
         <h3>AICTE Internship</h3>
         <p>October 2024 – December 2024</p>
-        <p>
-            Completed structured internship training
-            covering frontend and backend technology basics.
-        </p>
-
+        <p>Completed structured internship training covering frontend and backend technology basics.</p>
     </div>
-
 </section>
 
-
 <!-- PROJECTS SECTION -->
-
 <section class="section" id="projects">
-
     <div class="section-heading">
         <p>MY RECENT WORK</p>
         <h2>Featured <span>Projects</span></h2>
     </div>
-
     <div class="projects-container">
-
         <div class="project-card">
-
-            <div class="project-image">
-                <span>01</span>
-                <h2>Human Action Detection</h2>
-            </div>
-
+            <div class="project-image"><span>01</span><h2>Human Action Detection</h2></div>
             <div class="project-info">
-
                 <h3>Human Action Detection</h3>
-
-                <p>
-                    Developed machine learning models to
-                    classify human activities using wearable
-                    sensor data from the MHEALTH dataset.
-
-                    Achieved 96% accuracy using an LSTM model
-                    across 12 activity classifications.
-                </p>
-
-                <div class="tags">
-                    <span>Python</span>
-                    <span>Machine Learning</span>
-                    <span>LSTM</span>
-                </div>
-
+                <p>Developed machine learning models to classify human activities using wearable sensor data from the MHEALTH dataset. Achieved 96% accuracy using an LSTM model across 12 activity classifications.</p>
+                <div class="tags"><span>Python</span><span>Machine Learning</span><span>LSTM</span></div>
             </div>
-
         </div>
-
-
         <div class="project-card">
-
-            <div class="project-image">
-                <span>02</span>
-                <h2>Videozen</h2>
-            </div>
-
+            <div class="project-image"><span>02</span><h2>Videozen</h2></div>
             <div class="project-info">
-
                 <h3>Videozen</h3>
-
-                <p>
-                    Developed a video protection project
-                    using encryption and decryption with
-                    a combination of AES and Blowfish
-                    algorithms.
-                </p>
-
-                <div class="tags">
-                    <span>AES</span>
-                    <span>Blowfish</span>
-                    <span>Encryption</span>
-                </div>
-
+                <p>Developed a video protection project using encryption and decryption with a combination of AES and Blowfish algorithms.</p>
+                <div class="tags"><span>AES</span><span>Blowfish</span><span>Encryption</span></div>
             </div>
-
         </div>
-
     </div>
-
 </section>
 
-
 <!-- EDUCATION SECTION -->
-
 <section class="section" id="education">
-
     <div class="section-heading">
         <p>MY ACADEMIC BACKGROUND</p>
         <h2>Education & <span>Achievements</span></h2>
     </div>
-
     <div class="about-box">
-
         <h3>Bachelor of Technology</h3>
-
         <p>Computer Science and Engineering</p>
-
         <p>Santhiram Engineering College, Nandyal</p>
-
         <p>October 2022 – April 2026</p>
-
         <p><b>CGPA: 7.9</b></p>
-
         <br>
-
         <h3>Achievements</h3>
-
         <ul>
             <li>1st Place – Smart India Internal Hackathon 2023</li>
             <li>South Zone Finalist – Cryptic Crossword Puzzle, IIM</li>
             <li>Finalist – Dark Patterns Hackathon, IIT BHU</li>
             <li>AICTE Java Full Stack Course Completion Certificate</li>
         </ul>
-
     </div>
-
 </section>
-
 
 <!-- CONTACT SECTION -->
-
 <section class="section" id="contact">
-
     <div class="contact-box">
-
         <p>LET'S CONNECT</p>
-
         <h2>Let's Work <span>Together!</span></h2>
-
-        <p>
-            I am looking for opportunities to grow as a
-            developer, learn new technologies and contribute
-            to real-world projects.
-        </p>
-
-        <a href="mailto:kuruvasunitha879@gmail.com"
-           class="primary-btn">
-            Contact Me ↗
-        </a>
-
+        <p>I am looking for opportunities to grow as a developer, learn new technologies and contribute to real-world projects.</p>
+        <a href="mailto:kuruvasunitha879@gmail.com" class="primary-btn">Contact Me ↗</a>
     </div>
-
     <div class="social-links">
-
-        <a href="https://github.com/kuruvasunitha879"
-           target="_blank">GitHub ↗</a>
-
-        <a href="https://www.linkedin.com/in/sunitha-k-053729273/"
-           target="_blank">LinkedIn ↗</a>
-
-        <a href="mailto:kuruvasunitha879@gmail.com">
-            Email
-        </a>
-
+        <a href="https://github.com/kuruvasunitha879" target="_blank">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/sunitha-k-053729273/" target="_blank">LinkedIn ↗</a>
+        <a href="mailto:kuruvasunitha879@gmail.com">Email</a>
     </div>
-
-    <footer>
-        © 2026 Kuruva Sunitha | Frontend Developer
-    </footer>
-
+    <footer>© 2026 Kuruva Sunitha | Frontend Developer</footer>
 </section>
+
 <script>
 const words = ["Frontend Developer","Java Developer","SQL Developer","Fresher Ready to Learn"];
 let i = 0, j = 0, isDeleting = false;
@@ -395,5 +208,6 @@ function type(){
 }
 type();
 </script>
+
 </body>
 </html>

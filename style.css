@@ -145,3 +145,39 @@ footer{text-align:center;color:#64748b;font-size:13px;padding:16px 0;border-top:
   .hero-stats div{flex:1 1 40%}
   .home-content h1{font-size:28px}
 }
+/* ===== FIX FOR VERY SMALL PHONES - 400px ===== */
+@media(max-width:400px){
+  .home{
+    flex-direction:column-reverse;
+    padding-top:18px !important;
+    gap:10px;
+  }
+  .home-image{
+    margin-bottom:6px;
+  }
+  .profile-photo{
+    width:150px !important;
+    height:150px !important;
+  }
+  .home-image::before{
+    inset:-8px;
+  }
+  .home-content h1{
+    font-size:27px !important;
+  }
+  .home-content h2{
+    font-size:17px !important;
+  }
+  .hero-stats{
+    gap:8px;
+  }
+  .hero-stats div{
+    padding:8px 4px !important;
+  }
+  .description{
+    font-size:13.5px !important;
+  }
+  .navbar a{
+    font-size:12.5px;
+  }
+}

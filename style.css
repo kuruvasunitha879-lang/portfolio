@@ -13,6 +13,11 @@ img{max-width:100%;height:auto;display:block}
 .navbar a:hover{color:#38bdf8}
 .nav-btn{background:#38bdf8;color:#0f172a;padding:9px 20px;border-radius:25px;font-weight:600;font-size:14px;white-space:nowrap}
 
+/* ===== HAMBURGER WITHOUT JS ===== */
+.menu-toggle{display:none}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:6px}
+.hamburger span{width:26px;height:3px;background:#38bdf8;border-radius:5px;transition:0.3s;display:block}
+
 /* ===== ALL SECTIONS - NO GAP ===== */
 .section{padding:40px 6%;max-width:1100px;margin:0 auto}
 .section-heading{text-align:center;margin-bottom:28px;position:relative;padding-bottom:14px}
@@ -38,14 +43,10 @@ img{max-width:100%;height:auto;display:block}
 .availability{margin-top:18px;color:#94a3b8;font-size:14px}
 .availability::before{content:"● ";color:#22c55e;animation:blink 1.5s infinite}
 @keyframes blink{0%,100%{opacity:1}50%{opacity:0.3}}
-
-/* Hero Stats */
 .hero-stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
 .hero-stats div{background:#1e293b;border:1px solid #334155;padding:12px 16px;border-radius:12px;min-width:95px;text-align:center;flex:1}
 .hero-stats b{display:block;font-size:20px;color:#38bdf8}
 .hero-stats span{font-size:12px;color:#94a3b8}
-
-/* Photo - Floating + Ring */
 .home-image{flex-shrink:0;margin:0 auto;position:relative}
 .home-image::before{content:"";position:absolute;inset:-14px;border-radius:50%;border:2px dashed #38bdf8;opacity:0.5;animation:spin 18s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -63,7 +64,7 @@ img{max-width:100%;height:auto;display:block}
 
 /* ===== SKILLS ===== */
 .skills-container{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.skill-card{background:#1e293b;padding:22px;border-radius:12px;border-top:3px solid #38bdf8;text-align:center;transition:0.3s;position:relative;overflow:hidden}
+.skill-card{background:#1e293b;padding:22px;border-radius:12px;border-top:3px solid #38bdf8;text-align:center;transition:0.3s}
 .skill-card:hover{transform:translateY(-6px);border-color:#38bdf8;box-shadow:0 12px 25px rgba(56,189,248,0.25)}
 .skill-card h3{font-size:17px;margin-bottom:6px}
 .skill-card p{color:#94a3b8;font-size:13.5px}
@@ -112,13 +113,18 @@ footer{text-align:center;color:#64748b;font-size:13px;padding:16px 0;border-top:
   .profile-photo{width:250px;height:250px}
 }
 
-/* ===== MOBILE - 600px ===== */
+/* ===== MOBILE - 600px - HAMBURGER ===== */
 @media(max-width:600px){
-  .header{justify-content:center;text-align:center;padding:12px 4%}
-  .navbar{justify-content:center;width:100%;gap:10px 14px}
-  .navbar a{font-size:13px}
+  .header{justify-content:space-between;text-align:left;padding:12px 4%}
+  .hamburger{display:flex}
   .nav-btn{display:none}
-  .home{padding:25px 4% 20px;gap:22px}
+  .navbar{display:none;position:absolute;top:100%;left:0;width:100%;background:#0f172a;flex-direction:column;align-items:center;padding:18px 0;gap:16px;border-bottom:1px solid #1e293b;box-shadow:0 10px 20px rgba(0,0,0,0.4)}
+  .menu-toggle:checked ~ .navbar{display:flex}
+  .menu-toggle:checked ~ .hamburger span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+  .menu-toggle:checked ~ .hamburger span:nth-child(2){opacity:0}
+  .menu-toggle:checked ~ .hamburger span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+  .navbar a{font-size:16px}
+  .home{padding:25px 4% 20px;gap:22px;flex-direction:column-reverse}
   .section{padding:30px 4%}
   .home-content h2{min-height:28px}
   .profile-photo{width:200px;height:200px}
@@ -138,46 +144,9 @@ footer{text-align:center;color:#64748b;font-size:13px;padding:16px 0;border-top:
 /* ===== SMALL MOBILE - 380px ===== */
 @media(max-width:380px){
   .logo{font-size:21px}
-  .navbar a{font-size:12px}
   .skills-container{grid-template-columns:1fr}
   .profile-photo{width:170px;height:170px}
   .hero-stats{flex-wrap:wrap}
   .hero-stats div{flex:1 1 40%}
   .home-content h1{font-size:28px}
-}
-/* ===== FIX FOR VERY SMALL PHONES - 400px ===== */
-@media(max-width:400px){
-  .home{
-    flex-direction:column-reverse;
-    padding-top:18px !important;
-    gap:10px;
-  }
-  .home-image{
-    margin-bottom:6px;
-  }
-  .profile-photo{
-    width:150px !important;
-    height:150px !important;
-  }
-  .home-image::before{
-    inset:-8px;
-  }
-  .home-content h1{
-    font-size:27px !important;
-  }
-  .home-content h2{
-    font-size:17px !important;
-  }
-  .hero-stats{
-    gap:8px;
-  }
-  .hero-stats div{
-    padding:8px 4px !important;
-  }
-  .description{
-    font-size:13.5px !important;
-  }
-  .navbar a{
-    font-size:12.5px;
-  }
 }
